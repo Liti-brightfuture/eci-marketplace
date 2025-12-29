@@ -1,0 +1,152 @@
+.navbar {
+    background-color: #131921;
+    /* Amazon Dark Navbar */
+    color: var(--white);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-content {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.navbar-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.navbar-logo span {
+    color: var(--secondary-color);
+}
+
+.navbar-search {
+    flex: 1;
+    display: flex;
+    max-width: 600px;
+}
+
+.navbar-search.desktop-only {
+    display: flex;
+}
+
+.navbar-search input {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: var(--border-radius) 0 0 var(--border-radius);
+    border: none;
+    font-size: 16px;
+}
+
+.navbar-search button {
+    background-color: var(--secondary-color);
+    padding: 10px 15px;
+    border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    font-size: 18px;
+}
+
+.mobile-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-size: 32px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-links a {
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+    color: var(--secondary-color);
+}
+
+.cart-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cart-badge {
+    background-color: var(--secondary-color);
+    color: #131921;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
+
+.mobile-only {
+    display: none;
+}
+
+@media (max-width: 850px) {
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-only {
+        display: flex;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .navbar-search.mobile-only input {
+        flex: 1;
+        border: 1px solid #ddd;
+    }
+
+    .mobile-toggle {
+        display: block;
+        order: 2;
+    }
+
+    .navbar-logo {
+        order: 1;
+    }
+
+    .navbar-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #232f3e;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        display: none;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .navbar-links.open {
+        display: flex;
+    }
+
+    .cart-link {
+        width: 100%;
+        justify-content: center;
+        border-top: 1px solid #37475a;
+        padding-top: 15px;
+    }
+}
