@@ -90,6 +90,24 @@
     margin-top: 30px;
 }
 
+.success-info {
+    background-color: #f0f7ff;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin: 20px 0;
+    border: 1px dashed var(--primary-color);
+}
+
+.success-info p {
+    margin-bottom: 10px;
+}
+
+.spam-warning {
+    color: #cc3300 !important;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
 @media (max-width: 600px) {
     .checkout-page {
         padding: 20px 10px;

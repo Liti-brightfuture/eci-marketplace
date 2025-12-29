@@ -14,12 +14,12 @@ const Checkout = () => {
         setLoading(true);
 
         const orderNumber = Math.floor(100000 + Math.random() * 900000);
-        const googleFormLink = "https://forms.gle/placeholder"; // Placeholder link
+        const googleFormLink = "https://forms.gle/edvTZWgyDyfwx1kx7";
 
         // EmailJS config
-        const serviceId = "service_yfforje";
-        const templateId = "template_lts9bol";
-        const publicKey = "vRu1Pb_CaCctcPfRD";
+        const serviceId = "service_n5yjzki";
+        const templateId = "template_cvan081";
+        const publicKey = "JtBRynkLG5Wc7Xf73";
 
         // Create HTML table for items
         const itemsHtml = `
@@ -79,7 +79,10 @@ const Checkout = () => {
                 <div className="success-icon">✅</div>
                 <h2>Comandă plasată cu succes!</h2>
                 <p>Am trimis un email de confirmare la adresa: <strong>{email}</strong></p>
-                <p>Te rugăm să verifici email-ul pentru a completa formularul de feedback.</p>
+                <div className="success-info">
+                    <p>🎁 <strong>Ofertă specială:</strong> Verifică email-ul pentru a completa un formular și primești <strong>20% reducere</strong> la următoarea comandă!</p>
+                    <p className="spam-warning">⚠️ <em>Dacă nu găsești mesajul în Inbox, te rugăm să verifici și folderul <strong>Spam</strong>.</em></p>
+                </div>
                 <a href="/" className="btn-primary">Înapoi la magazin</a>
             </div>
         );
